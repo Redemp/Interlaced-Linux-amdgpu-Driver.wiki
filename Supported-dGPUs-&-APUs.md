@@ -1,4 +1,4 @@
-# AMD dGPUs Supporting Interlaced Output via the Linux `amdgpu` Driver
+# ✅ AMD dGPUs Supporting Interlaced Output via the Linux `amdgpu` Driver
 
 > ✅ **Confirmed Interlace Support**  
 > ❌ **Excluded**: Sea Islands (GCN 2.x), Bonaire, Kabini, Kaveri, Hawaii, Mullins, HD7790, R7 260, R9 290, R7 360, R9 390  
