@@ -1,10 +1,24 @@
 # AMD dGPUs Supporting Interlaced Output via the Linux `amdgpu` Driver
 
+## 🔧 Driver Context
+
+This compatibility list assumes the use of the `amdgpu` driver **with Display Core (DC) enabled**, which is the default for modern Linux systems.
+
+> ⚠️ Some older GPUs (e.g., GCN 1.0 or GCN 2.0) may support interlaced video **only** when using:
+> - `amdgpu.dc=0` kernel parameter, or
+> - The legacy `radeon` driver
+>
+> These setups are outside the scope of this wiki but may still work.
+
 ---
 
 ## ❌ Excluded dGPUs – Sea Islands (GCN 2.x / DCE 8.x)
 
-> These GPUs are based on the Sea Islands architecture (GCN 2.x) and **do not support interlaced video output** under the `amdgpu` driver, despite the hardware being GCN-class. Interlace modes fail to activate or are not exposed at all.
+These GPUs are either:
+- Not supported for interlace under `amdgpu` with Display Core (DC) enabled, or
+- Require legacy methods (`amdgpu.dc=0` or `radeon`)
+
+They are excluded **to simplify support expectations** for modern distributions.
 
 ### Known Unsupported Chips and Products:
 
