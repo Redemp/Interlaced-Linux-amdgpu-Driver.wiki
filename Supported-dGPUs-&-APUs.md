@@ -61,8 +61,10 @@ They are excluded **to simplify support expectations** for modern distributions.
 - Radeon HD 7950/7970 / 7990  
 - Radeon R7 240/250/250X  
 - Radeon R7 265  
+- Radeon R7 370
 - Radeon R9 270/270X  
 - Radeon R9 280/280X  
+- Radeon R9 370/370X
 - Radeon R7 340/350/350X  
 - Radeon R5 240 / R5 430 / R5 435  
 - Radeon 520 (Oland variant)  
@@ -71,6 +73,7 @@ They are excluded **to simplify support expectations** for modern distributions.
 - FirePro S4000X
 - FirePro S7000 / S9000 / S10000  
 - Embedded Radeon E8860
+
 
 ✅ All confirmed via amdgpu (GCN 1.0)
 
